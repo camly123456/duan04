@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- text căn chỉnh chữ -->
+
+    <!-- text-wrap cho văn bản xuống dòng nằm vọn trong div
+        chỉ xuống dòng khi gặp dấu cách
+
+        text-nowrap ko cho đoạn văn bản xuống dòng
+
+        text-break xuống dòng khi khối chứa nó
+        ko đủ chỗ chứa
+
+        text-lowercase chuyển hết chữ thành in thường
+
+        text-uppercase chuyển hết chữ sang in hoa
+
+        text-capitalize chuyển hết chữ cái đầu in hoa 
+
+        fs-1 => fs-6 là cỡ chữ 1 là lớn nhất font chữ 
+
+        lh-1 khoảng cách từ ngắn nhất
+        lh-sm ngắn thứ 2
+        lh-base ngắn thứ 3
+        lh-lg ngắn thứ 4
+
+        font-monospace khoảng cách giữa các từ bằng nhau
+
+        text-reset bỏ màu mặc định của chữ đi
+
+        text-decoration-underline gạch chân từ
+         
+        text-decoration-line-through gạch ngang từ
+
+        text-decoration-none bỏ dấu gạch chân 
+
+    -->
+
+    <div class="bg-primary text-center">
+      <p>Phần text căn chỉnh chữ</p>
+    </div>
+    <p class="text-start">Start aligned text on all viewport sizes.</p>
+    <p class="text-center">Center aligned text on all viewport sizes.</p>
+    <p class="text-end">End aligned text on all viewport sizes.</p>
+
+    <!-- text áp dụng cho Breakpoint  
+    
+    cú pháp text-sm-end
+    -->
+    <p class="text-sm-end">
+      End aligned text on viewports sized SM (small) or wider.
+    </p>
+    <p class="text-md-end">
+      End aligned text on viewports sized MD (medium) or wider.
+    </p>
+    <p class="text-lg-end text-md-center">
+      End aligned text on viewports sized LG (large) or wider.
+    </p>
+    <p class="text-xl-end">
+      End aligned text on viewports sized XL (extra large) or wider.
+    </p>
+    <p class="text-xxl-end">
+      End aligned text on viewports sized XXL (extra extra large) or wider.
+    </p>
+
+    <div class="badge text-bg-primary text-wrap" style="width: 6rem">
+      This text should wrap.
+    </div>
+
+    <div class="text-nowrap bg-body-secondary border" style="width: 8rem">
+      This text should overflow the parent.
+    </div>
+
+    <p class="text-break">
+      mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+    </p>
+
+    <p class="text-lowercase">Lowercased text.</p>
+    <p class="text-uppercase">Uppercased text.</p>
+    <p class="text-capitalize">CapiTaliZed text.</p>
+
+    <div class="bg-primary text-center">
+      <p>font size</p>
+    </div>
+
+    <p class="fs-1">.fs-1 text</p>
+    <p class="fs-2">.fs-2 text</p>
+    <p class="fs-3">.fs-3 text</p>
+    <p class="fs-4">.fs-4 text</p>
+    <p class="fs-5">.fs-5 text</p>
+    <p class="fs-6">.fs-6 text</p>
+
+    <div class="bg-primary text-center">
+      <p>Line height khoảng cách các từ</p>
+    </div>
+    <p class="lh-1">
+      This is a long paragraph written to show how the line-height of an element
+      is affected by our utilities. Classes are applied to the element itself or
+      sometimes the parent element. These classes can be customized as needed
+      with our utility API.
+    </p>
+    <p class="lh-sm">
+      This is a long paragraph written to show how the line-height of an element
+      is affected by our utilities. Classes are applied to the element itself or
+      sometimes the parent element. These classes can be customized as needed
+      with our utility API.
+    </p>
+    <p class="lh-base">
+      This is a long paragraph written to show how the line-height of an element
+      is affected by our utilities. Classes are applied to the element itself or
+      sometimes the parent element. These classes can be customized as needed
+      with our utility API.
+    </p>
+    <p class="lh-lg">
+      This is a long paragraph written to show how the line-height of an element
+      is affected by our utilities. Classes are applied to the element itself or
+      sometimes the parent element. These classes can be customized as needed
+      with our utility API.
+    </p>
+
+    <div class="bg-primary text-center">
+      <p>font Monospace</p>
+    </div>
+
+    <p class="">This is in monospace</p>
+    <p class="font-monospace">This is in monospace</p>
+
+    <div class="bg-primary text-center">
+      <p>Reset color</p>
+    </div>
+    <p class="text-body-secondary">
+      Secondary body text with a
+      <a href="#" class="text-reset text-decoration-none">reset link</a>.
+    </p>
+
+    <a href="" class="text-decoration-none">link liên kết</a>
+    <!--  -->
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

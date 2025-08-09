@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài Justify content theo trục x -->
+    <!-- 
+      .justify-content-start    =>  justify-content: flex-start
+      .justify-content-end      =>  justify-content: flex-end
+      .justify-content-center   =>  justify-content: center
+      .justify-content-between  =>  justify-content: space-between
+      .justify-content-around   =>  justify-content: space-around 
+      .justify-content-evenly   =>  justify-content: space-evenly
+     -->
+
+    <!-- justify-content-start mặc định -->
+    <div class="d-flex justify-content-start">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- justify-content-end đẩy hết 
+        phần tử sang end -->
+    <div class="d-flex justify-content-end mt-2 border">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- justify-content-center căn hết 
+        phần tử ra giữa khối 
+    -->
+    <div class="d-flex justify-content-center mt-2 border">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- justify-content-between các phần tử
+       khoảng cách đều nhau nhưng sát lề 
+    -->
+    <div class="d-flex justify-content-between mt-2 border">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- justify-content-around khoảng cách
+       các phần tử là bằng nhau-->
+    <div class="d-flex justify-content-around mt-2 border">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- justify-content-evenly khoảng cách
+        các phần tử là đều nhau cả lề 
+    -->
+    <div class="d-flex justify-content-evenly mt-2 border">
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div
+      class="d-flex justify-content-end justify-content-sm-evenly justify-content-md-center justify-content-lg-between mt-2 border"
+    >
+      <div class="box border-primary bg-info-subtle p-3">item 1</div>
+      <div class="box border-primary bg-info-subtle p-3">item 2</div>
+      <div class="box border-primary bg-info-subtle p-3">item 3</div>
+      <div class="box border-primary bg-info-subtle p-3">item 4</div>
+    </div>
+
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

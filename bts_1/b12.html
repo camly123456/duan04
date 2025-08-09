@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- gutter  -->
+
+    <!--  Khoảng Cách Giữa Các Cột Và Hàng Với Gutter
+
+    gx-* chiều ngang 
+    gy-* chiều dọc
+    g-* cả 2 chiều 
+    chạy từ 0 > 5
+    0 = 0px
+    1 = 1rem *0.25(4px) 
+    2 = 1rem *0.5 (8px) 
+    3 = 1rem 16px  
+    4 = 1rem * 1.5 (24px)
+    5 = 1rem * 3  (48px)
+    
+    gx là khoảng cách các cột 
+    gx là thêm padding tạo ra khoảng cách
+
+    gy là khoảng cách các cột nằm ngang
+    gy là margin  
+    cú pháp 
+    gx-1 
+    
+    chú ý 
+    gx , gy code cho row dòng tác động cho col cột
+
+    overflow-hidden ẩn phần thừa ra box cha
+    -->
+    <!-- theo gutter cột  -->
+    <div class="container text-center bg-primary" style="height: 50px">
+      <div class="row gx-5 bg-info">
+        <div class="col">
+          <div class="">Custom column padding</div>
+        </div>
+        <div class="col">
+          <div class="">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- xử lý phần thừa khởi giao diện -->
+    <div
+      class="container text-center bg-primary mt-4 overflow-hidden"
+      style="height: 50px"
+    >
+      <div class="row gx-5 bg-info">
+        <div class="col">
+          <div class="">Custom column padding</div>
+        </div>
+        <div class="col">
+          <div class="">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- theo gutter cột nằm ngang  -->
+    <div class="container mt-2 overflow-hidden bg-info-subtle text-center">
+      <div class="row gy-5">
+        <div class="col-6 bg-danger-subtle">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- gutter cả 2 chiều -->
+
+    <div
+      class="container overflow-hidden text-center mt-4 border border-5 bg-body-secondary"
+    >
+      <div class="row g-5">
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- áp dụng vs Breakpoint -->
+
+    <div
+      class="container overflow-hidden text-center mt-4 border border-5 bg-body-secondary"
+    >
+      <div class="row g-2 gy-md-5 gy-lg-2 gx-md-5">
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+        <div class="col-6">
+          <div class="p-3 border border-danger">Custom column padding</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài Align self code riêng cho con Theo y-->
+    <!-- 
+    .align-self-start     =>   align-self: flex-start
+    .align-self-end       =>   align-self: flex-end 
+    .align-self-center    =>   align-self: center 
+    .align-self-baseline  =>   align-self: baseline
+    .align-self-stretch   =>   align-self: stretch
+    -->
+
+    <!-- VD1  align-self-start riêng từng phần tử con
+    đẩy lên trên
+    -->
+    <div
+      class="d-flex bg-primary-subtle align-items-center"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle">item 1</div>
+      <div class="item border p-2 bg-warning-subtle">item 2</div>
+      <div class="item border p-2 bg-warning-subtle align-self-start">
+        item 3
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 4</div>
+    </div>
+
+    <!-- VD2 align-self-end riêng từng phần tử con
+    đẩy xuống dưới-->
+    <div
+      class="d-flex bg-primary-subtle align-items-center mt-2"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle align-self-start">
+        item 1
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 2</div>
+      <div class="item border p-2 bg-warning-subtle align-self-end">item 3</div>
+      <div class="item border p-2 bg-warning-subtle">item 4</div>
+    </div>
+
+    <!-- VD3 align-self-center riêng từng phần tử con
+    vào giữa khối box-->
+    <div
+      class="d-flex bg-primary-subtle align-items-end mt-2"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle align-self-start">
+        item 1
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 2</div>
+      <div class="item border p-2 bg-warning-subtle align-self-center">
+        item 3
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 4</div>
+    </div>
+    <!-- VD4 align-self-baseline riêng từng phần tử con
+    theo đường cơ sở chân chữ-->
+    <div
+      class="d-flex bg-primary-subtle align-items-end mt-2"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle align-self-baseline">
+        item 1
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 2</div>
+      <div class="item border p-2 bg-warning-subtle align-self-center">
+        item 3
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 4</div>
+    </div>
+    <!-- VD5 align-self-stretch riêng từng phần tử con
+    kéo dãn cao bằng cha-->
+    <div
+      class="d-flex bg-primary-subtle align-items-end mt-2"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle align-self-baseline">
+        item 1
+      </div>
+      <div class="item border p-2 bg-warning-subtle align-self-stretch">
+        item 2
+      </div>
+      <div class="item border p-2 bg-warning-subtle align-self-center">
+        item 3
+      </div>
+      <div class="item border p-2 bg-warning-subtle">item 4</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div
+      class="d-flex bg-primary-subtle align-items-start mt-2"
+      style="height: 130px"
+    >
+      <div class="item border p-2 bg-warning-subtle">item 1</div>
+      <div
+        class="item border p-2 bg-warning-subtle align-self-md-center align-self-sm-end align-self-start"
+      >
+        item 2
+      </div>
+      <div class="item border p-2 bg-warning-subtle align-self-center">
+        item 3
+      </div>
+      <div class="item border p-2 bg-warning-subtle align-self-lg-center">
+        item 4
+      </div>
+    </div>
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

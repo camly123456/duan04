@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài flex Disrection -->
+    <!-- 
+    .flex-row             => flex-disrection: row
+    .flex-row-reverse     => flex-disrection: row-reverse
+    .flex-column          => flex-disrection: column
+    .flex-column-reverse  => flex-disrection: column-reverse
+    -->
+
+    <div class="d-flex flex-column flex-sm-row">
+      <div class="box bg-primary-subtle p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+    <!-- flex-row mặc định ko xoay trục -->
+    <div class="d-flex flex-row mt-5">
+      <div class="box bg-primary-subtle p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+
+    <!-- flex-row-reverse đảo ngược end thành strat 
+     vào đảo ngược vị trí các phần tử con -->
+    <div class="d-flex flex-row-reverse mt-5">
+      <div class="box bg-primary-subtle p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+
+    <!--  flex-column xoay trục x nằm dọc và
+         trục y nằm ngang -->
+    <div class="d-flex flex-column mt-2">
+      <div class="box bg-primary-subtle p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+
+    <!-- flex-column-reverse xoay trục
+      x nằm dọc và trục y nằm ngang và 
+      đảo ngược thứ tự phần tử-->
+    <div class="d-flex flex-column-reverse mt-2">
+      <div class="box bg-primary-subtle p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div class="d-flex flex-column flex-sm-row mt-2 justify-content-sm-between">
+      <div class="box bg-primary p-3">box-1</div>
+      <div class="box bg-primary-subtle p-3 my-2 my-sm-0">box-2</div>
+      <div class="box bg-primary-subtle p-3">box-3</div>
+    </div>
+
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

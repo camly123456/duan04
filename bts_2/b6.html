@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài flex-fill -->
+    <!--
+    flex-fill => 1 1 auto chia tỷ lệ giãn,
+    có 3 tham số
+    1 flex-grow phân chia chiến bao nhiêu phần 
+     trong bootstrap có 2 giá trị 0 , 1  
+     giá trị 1 chiến hết khoảng thừa còn lại
+     giá trị 0 chiến vừa bằng nội dung 
+
+    2 flex-shrink điều khiểu sự
+     dãn ra và co vào của 1 phần tử 
+     trong bootstrap có 2 giá trị 0 , 1
+     giá trị 1 co vào đến mức tối tiểu 
+     giá trị 0 ko co vào
+
+    3 flex-basis xét min size item cho main axis trục x  
+     -->
+    <!-- flex-fill = 1 1 auto -->
+    <div class="d-flex bg-info-subtle">
+      <div class="p-2 flex-fill flex-grow-1 border-primary-subtle">
+        Flex item with a lot of content
+      </div>
+      <div class="p-2 flex-fill border border-primary">Flex item</div>
+      <div class="p-2 flex-fill border-primary-subtle">Flex item</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div class="d-flex bg-info-subtle mt-4">
+      <div class="p-2 flex-md-fill border-primary-subtle">
+        Flex item with a lot of content
+      </div>
+      <div class="p-2 flex-fill border border-primary">Flex item</div>
+      <div class="p-2 flex-fill border-primary-subtle">Flex item</div>
+    </div>
+
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

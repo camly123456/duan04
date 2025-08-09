@@ -1,0 +1,26 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "-webkit-text-size-adjust",
+          "text-align: -webkit-match-parent",
+          "-webkit-overflow-scrolling",
+          "color-adjust",
+          "user-select",
+          "mask-image",
+          "mask-size",
+          "mask-position",
+          "print-color-adjust",
+          "print-color-adjust: exact"
+        ]
+      }
+    ],
+    "no-inline-styles": "off",
+    "axe/name-role-value": "off"
+  }
+}

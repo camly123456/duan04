@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài navbar Responsive -->
+
+    <!-- vp là Responsive
+    0.1 navbar quy định các kiểu dáng cho navbar
+
+    1.container-xl vs Breakpoints dưới 1200px thì 100% chiều rộng
+    
+    1.1 navbar-expand-lg sẽ quy định với vp nào thì navbar
+    mở rộng hiện full thông tin
+    
+    2. container-fluid là 100% mọi Breakpoints ,
+    container-xl vs Breakpoints dưới 1200px thì 100%,..
+    
+    3. a navbar-brand là logo hoặc tên website,tên công ty..
+     
+    4. navbar-toggler nếu độ rộng màn hình >= navbar-expand-lg,
+    thì ẩn đi và gặp các Breakpoints đc đặt ở cha cũng ẩn    
+
+    vd  navbar-toggler gặp navbar-expand-md thì hiện thông tin
+
+
+    5 navbar-toggler-icon là icon
+
+    6 thuốc tính bootstrap data-bs-toggle="collapse" tìm kiếm tên trong "" 
+    để điều khiểu đóng mở phần tử mục tiêu là data-bs-target="#navbarSupportedContent"
+    đóng mở có ID trong data-bs-target=""
+    
+    7 aria-controls="navbarSupportedContent" hỗ trợ trình đọc màn hình 
+
+    -->
+    <nav class="navbar navbar-expand-xl bg-primary">
+      <div class="container-xl border">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Features</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- cách 2 0 dùng thẻ ul > li -->
+    <nav class="navbar navbar-expand-lg bg-primary mt-2">
+      <div class="container-xl">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+          aria-controls="navbarNavAltMarkup"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-nav">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link" href="#">Features</a>
+            <a class="nav-link" href="#">Pricing</a>
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

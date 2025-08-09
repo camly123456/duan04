@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài order -->
+    <!-- 
+    thay đổi thứ tự các item 
+    .order-0  => nằm trên rồi đến 1, 2, 3 ,4 ,5
+    .order-1
+    .order-2
+    .order-3
+    .order-4
+    .order-5
+
+    .order-first muôn muôn nằm trên tất cả -1
+    .order-last muôn muôn nằm cuối 6
+    -->
+
+    <!-- VD1 nếu ko khai báo order thì là 0 -->
+    <div class="border border-danger border-2 m-2 d-flex flex-nowrap">
+      <div class="border border-primary order-3 p-2">First flex item 1</div>
+      <div class="border border-primary order-2 p-2">Second flex item 2</div>
+      <div class="border border-primary order-1 p-2">Third flex item 3</div>
+    </div>
+
+    <div class="border border-danger border-2 m-2 d-flex flex-nowrap">
+      <div class="border border-primary p-2">First flex item 1</div>
+      <div class="border border-primary order-2 p-2">Second flex item 2</div>
+      <div class="border border-primary order-1 p-2">Third flex item 3</div>
+    </div>
+
+    <!-- order-first muôn muôn nằm trên tất cả -1 -->
+    <div class="border border-danger border-2 m-2 d-flex flex-nowrap">
+      <div class="border border-primary order-first p-2">First flex item 1</div>
+      <div class="border border-primary order-2 p-2">Second flex item 2</div>
+      <div class="border border-primary order-1 p-2">Third flex item 3</div>
+    </div>
+
+    <!--  .order-last muôn muôn nằm cuối 6 -->
+    <div class="border border-danger border-2 m-2 d-flex flex-nowrap">
+      <div class="border border-primary order-3 p-2">First flex item 1</div>
+      <div class="border border-primary order-last p-2">Second flex item 2</div>
+      <div class="border border-primary order-1 p-2">Third flex item 3</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div class="border border-danger border-2 m-2 d-flex flex-nowrap">
+      <div
+        class="border border-primary order-3 order-md-0 order-sm-2 bg-danger p-2"
+      >
+        First flex item 1
+      </div>
+      <div
+        class="border border-primary order-2 order-md-3 order-sm-1 bg-primary p-2"
+      >
+        Second flex item 2
+      </div>
+      <div
+        class="border border-primary order-1 order-md-2 order-sm-3 bg-warning p-2"
+      >
+        Third flex item 3
+      </div>
+    </div>
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

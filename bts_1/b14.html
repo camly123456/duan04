@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <style>
+    a {
+      display: flex;
+    }
+  </style>
+  <body>
+    <!-- Display Utilities -->
+
+    <!--
+    d-none = display: none;
+    phần tử biến mất khởi giao diện  
+    
+    d-inline chỉ bằng chiến nội dung nó chứa
+
+    d-block chiến hết chiều ngang của thẻ cha
+    
+    d-table là bảng có 
+    d-table-row là dòng có 
+    d-table-cell là cột
+
+    d-table là bọc toàn bộ d-table-row 
+    d-table-row bọc d-table-cell
+    -->
+    <div class="d-none">học Display</div>
+    <div class="bg-danger d-inline-block">học Display</div>
+
+    <div class="d-inline bg-info">Abc 123</div>
+
+    <div class="d-block bg-warning">d-block</div>
+
+    <!--  Display áp dụng breakpoints -->
+    <div class="d-inline d-md-block bg-danger-subtle">
+      Display vs breakpoints
+    </div>
+    <div class="d-print-block d-none bg-info">màn hình print in</div>
+
+    <div class="d-table mt-5">
+      <div class="d-table-row">
+        <div class="d-table-cell p-3 border border-primary">số thứ tự</div>
+        <div class="d-table-cell p-3 border border-primary">Họ tên</div>
+        <div class="d-table-cell p-3 border border-primary">Số đt</div>
+        <div class="d-table-cell p-3 border border-primary">Quê quán</div>
+      </div>
+      <div class="d-table-row">
+        <div class="d-table-cell p-3 border border-primary">1</div>
+        <div class="d-table-cell p-3 border border-primary">nguyễn văn a</div>
+        <div class="d-table-cell p-3 border border-primary">098423456789</div>
+        <div class="d-table-cell p-3 border border-primary">Hưng yên</div>
+      </div>
+      <div class="d-table-row">
+        <div class="d-table-cell p-3 border border-primary">1</div>
+        <div class="d-table-cell p-3 border border-primary">nguyễn văn a</div>
+        <div class="d-table-cell p-3 border border-primary">098423456789</div>
+        <div class="d-table-cell p-3 border border-primary">Hưng yên</div>
+      </div>
+    </div>
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

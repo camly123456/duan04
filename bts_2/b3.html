@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài align-items trục y -->
+
+    <!-- 
+    .align-items-start     => align-items: flex-start
+    .align-items-end       => align-items: flex-end 
+    .align-items-center    => align-items: center
+    .align-items-baseline  => align-items: baseline
+    .align-items-stretch   => align-items: stretch
+    -->
+
+    <!-- align-items-start mặc định 
+       phần tử đẩy hết lên trên 
+    -->
+    <div
+      class="border d-flex align-items-start border-primary bg-warning-subtle"
+      style="height: 100px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+
+    <!-- align-items-end đẩy hết xuống dưới end -->
+    <div
+      class="border d-flex align-items-end border-primary bg-warning-subtle mt-2"
+      style="height: 140px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+
+    <!-- align-items-center căn ra giữa theo y -->
+    <div
+      class="border d-flex align-items-center border-primary bg-warning-subtle mt-2"
+      style="height: 160px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+
+    <!-- align-items-baseline 
+        căn theo chân chữ đường cơ sỏ -->
+    <div
+      class="border d-flex align-items-baseline border-primary bg-warning-subtle mt-2"
+      style="height: 120px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+
+    <!-- align-items-stretch kéo dãn cao bằng cha -->
+    <div
+      class="border d-flex align-items-stretch border-primary bg-warning-subtle mt-2"
+      style="height: 160px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div
+      class="border d-flex align-items-center align-items-sm-end align-items-md-stretch border-primary bg-warning-subtle mt-2"
+      style="height: 160px"
+    >
+      <div class="item bg-info">item 1</div>
+      <div class="item bg-info">item 2</div>
+      <div class="item bg-info">item 3</div>
+      <div class="item bg-info">item 4</div>
+    </div>
+    <!-- 24 -->
+    <!-- js -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

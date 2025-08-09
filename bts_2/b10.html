@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="./mystyle.css" />
+    <title>Navbar</title>
+  </head>
+  <body>
+    <!-- container-fluid luôn = 100% mọi Breakpoints -->
+    <nav class="navbar bg-primary">
+      <div class="container-fluid">
+        <a class="navbar-brand" target="blank" href="http://tuhoc.cc">Navbar</a>
+      </div>
+    </nav>
+
+    <!-- trong navbar có thể chứa thể chứa link liên kết
+    class h1 giống thẻ h1 có thể thêm text , hình ảnh 
+    -->
+
+    <!-- container-xl vs Breakpoints dưới 1200px thì 100%  -->
+    <nav class="navbar bg-primary-subtle mt-2">
+      <div class="container-xl">
+        <span class="navbar-brand mb-0 h1">Navbar</span>
+      </div>
+    </nav>
+
+    <!-- thêm hình ảnh vào navbar -->
+    <nav class="navbar bg-primary mt-3">
+      <div class="container-xl">
+        <img src="../img/logo.svg" alt="" class="imglogo m-0 navbar-brand" />
+      </div>
+    </nav>
+
+    <nav class="navbar bg-primary mt-3">
+      <div class="container-xl justify-content-center justify-content-md-start">
+        <a
+          href="http://tuhoc.cc"
+          class="text-bg-primary text-decoration-none d-flex align-content-center"
+        >
+          <img src="../img/logo.svg" alt="" class="imglogo m-0 navbar-brand" />
+          <p class="ms-2 my-auto">bootstrap</p>
+        </a>
+      </div>
+    </nav>
+
+    <!-- nhúng js bootstrap -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

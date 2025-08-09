@@ -1,0 +1,60 @@
+.img-demo {
+  width: 150px;
+}
+.btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.circle {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background-color: aliceblue;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%) scale(0);
+  animation: scale 0.5s ease;
+  border-radius: 50%;
+}
+
+@keyframes scale {
+  to {
+    transform: translate(-50%, -50%) scale(3);
+    opacity: 0;
+  }
+}
+
+.feature-item img {
+  width: 50px;
+  height: auto;
+}
+
+/* main-header */
+.main-header {
+  padding-top: 100px;
+}
+
+/*  background-size: cover; tự động dãn ra 
+    background-position: center; lấy tâm của hình 
+    ảnh
+*/
+
+.subcribe {
+  background-image: url(../img/subscribe.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.brand-icon img {
+  width: 130px;
+}
+
+.copy-right {
+  background-color: black;
+}
+
+.blur-filter {
+  background-color: rgba(217, 206, 192, 0.742);
+}
+/* 48 */

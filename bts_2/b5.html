@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <link rel="stylesheet" href="../bts_1/docs.css" />
+    <title>Document</title>
+  </head>
+  <body class="p-3 m-0 border-0 bd-example m-0 border-0 bd-example-flex">
+    <!-- bài flex-grow phân chia chiến bao nhiêu phần 
+      và flex-shrink điều khiểu sự
+     dãn ra và co vào của 1 phần tử chỉ có 2 giá trị 0 , 1-->
+
+    <!-- flex-grow phân chia chiến bao nhiêu phần 
+     trong bootstrap có 2 giá trị 0 , 1  
+     giá trị 1 chiến hết khoảng thừa còn lại
+     giá trị 0 chiến vừa bằng nội dung 
+     -->
+    <div class="d-flex">
+      <div class="p-2 flex-grow-1">flex item</div>
+      <div class="p-2">flex item</div>
+      <div class="p-2">flex item</div>
+    </div>
+
+    <!-- flex-shrink điều khiểu sự
+     dãn ra và co vào của 1 phần tử chỉ có 2 giá trị 0 , 1
+     trong bootstrap có 2 giá trị 0,1
+     giá trị 0 là không co 
+     giá trị 1 là co lại lại đến tối tiểu
+     -->
+    <div class="d-flex mt-3">
+      <div class="p-2 w-100 flex-shrink-0">Flex item</div>
+      <div class="p-2 flex-shrink-1">Flex item</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div class="d-flex mt-3">
+      <div class="p-2 w-100 flex-md-shrink-0 flex-lg-shrink-1">Flex item</div>
+      <div class="p-2 flex-shrink-1">Flex item</div>
+    </div>
+
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

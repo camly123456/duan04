@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <!-- my stylet -->
+    <link rel="stylesheet" href="./docs.css" />
+    <title>Tự học lập trình</title>
+  </head>
+  <body
+    class="p-3 m-0 border-0 bd-example m-0 border-0 bd-example-position-utils border"
+  >
+    <!-- translate-middle dịch chuyển tâm của phần tử 
+    position-absolute căn theo phần tử cha gần nhất có
+    position-relative
+    -->
+    <div class="position-relative border border-primary">
+      <div
+        class="position-absolute top-0 start-0 translate-middle bg-primary"
+      ></div>
+      <div class="position-absolute top-0 end-0"></div>
+      <div class="position-absolute top-50 start-50 translate-middle"></div>
+      <div class="position-absolute bottom-0 end-0"></div>
+      <div class="position-absolute bottom-0 start-0"></div>
+    </div>
+    <!-- 16 -->
+    <!-- nhúng bt -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

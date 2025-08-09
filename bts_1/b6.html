@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- css bt -->
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- phần lưới container  -->
+    <!-- trong container có row 
+     trong row có 12 col cột 
+
+     col-bao nhiêu cột từ 1 đến 12
+     col-2
+     -->
+    <div class="container">
+      <div class="row">
+        <div class="border col">1</div>
+        <div class="border col">2</div>
+        <div class="border col">3</div>
+        <div class="border col">4</div>
+        <div class="border col">5</div>
+        <div class="border col">6</div>
+        <div class="border col">7</div>
+        <div class="border col">8</div>
+        <div class="border col">9</div>
+        <div class="border col">10</div>
+        <div class="border col">11</div>
+        <div class="border col">12</div>
+      </div>
+    </div>
+
+    <!-- column size chiêu bao nhiên cột -->
+    <div class="container">
+      <div class="row mt-2">
+        <div class="border-primary text-center border col-2">1</div>
+        <div class="border-primary text-center border col-4">2</div>
+        <div class="border-primary text-center border col-6">3</div>
+      </div>
+    </div>
+
+    <!-- column size vs with breakpoints-->
+    <!-- sm áp dụng  >=576px -->
+    <div class="container">
+      <div class="row mt-2">
+        <div class="border-primary text-center border col-sm-2">1</div>
+        <div class="border-primary text-center border col-sm-4">2</div>
+        <div class="border-primary text-center border col-sm-6">3</div>
+      </div>
+    </div>
+
+    <!-- trong khối div có nhiều breakpoints -->
+
+    <div class="container">
+      <div class="row mt-2">
+        <div
+          class="col col-md-3 col-sm-2 col-xl-4 border border-primary text-center"
+        >
+          1
+        </div>
+      </div>
+    </div>
+    <!-- js bt -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

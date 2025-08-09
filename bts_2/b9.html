@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài align-content theo trục y nhưng tác dụng cho nhiều hàng -->
+    <!--
+     .align-content-start    =>  align-content: flex-start
+     .align-content-end      =>  align-content: flex-end
+     .align-content-center   =>  align-content: center
+     .align-content-between  =>  align-content: space-between
+     .align-content-around   =>  align-content: space-around 
+     .align-content-stretch  =>  align-content: stretch mặc định
+    -->
+
+    <!-- align-content-start đẩy hết lên trên -->
+    <div
+      class="border border-danger d-flex align-content-start flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- align-content-end đấy hết xuống dưới -->
+    <div
+      class="border border-danger d-flex align-content-end flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- align-content-end căn vào giữa theo y -->
+    <div
+      class="border border-danger d-flex align-content-center flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- align-content-between 
+      khoảng cách là đều nhau sát lề theo y
+    -->
+    <div
+      class="border border-danger d-flex align-content-between flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- align-content-around
+     khoảng cách xung quanh là bằng nhau-->
+    <div
+      class="border border-danger d-flex align-content-around flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- align-content-stretch mặc định -->
+    <div
+      class="border border-danger d-flex align-content-stretch flex-wrap mb-3 bg-info-subtle"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div
+      class="border border-danger d-flex align-content-stretch flex-wrap mb-3 bg-info-subtle align-content-sm-between align-content-md-center"
+      style="height: 200px"
+    >
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+      <div class="border border-primary p-2">Flex item</div>
+    </div>
+
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

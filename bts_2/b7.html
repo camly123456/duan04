@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../bootstrap/bt_css/css_main.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- bài Wrap -->
+    <!-- 
+    .flex-nowrap  =>  flex-wrap: nowrap mặc định
+    .flex-wrap    =>  flex-wrap: wrap 
+    .flex-wrap-reverse =>  flex-wrap: wrap-reverse
+    -->
+
+    <!-- 1 flex-nowrap ko cho item con xuống hàng -->
+    <div class="bd-example bd-example-flex">
+      <div
+        class="d-flex border border-danger flex-nowrap bg"
+        style="width: 8rem"
+      >
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+      </div>
+    </div>
+
+    <!-- 2 flex-wrap xuống hàng khi box cha 
+        không đủ chỗ chứa thì tự động xuống hàng 
+    -->
+    <div class="bd-example bd-example-flex">
+      <div
+        class="d-flex border border-danger border-2 mt-2 flex-wrap"
+        style="width: 8rem"
+      >
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+      </div>
+    </div>
+
+    <!-- flex-wrap-reverse xuống hàng 
+     nhưng đảo ngược vị trí của item con -->
+    <div class="bd-example bd-example-flex">
+      <div
+        class="d-flex border border-danger border-2 mt-2 flex-wrap-reverse"
+        style="width: 8rem"
+      >
+        <div class="p-2 border bg-primary-subtle">Flex item 1</div>
+        <div class="p-2 border bg-primary-subtle">Flex item 2</div>
+        <div class="p-2 border bg-primary-subtle">Flex item 3</div>
+        <div class="p-2 border bg-primary-subtle">Flex item 4</div>
+        <div class="p-2 border bg-primary-subtle">Flex item 5</div>
+      </div>
+    </div>
+
+    <!-- áp dụng breakpoints -->
+    <div class="bd-example bd-example-flex">
+      <div
+        class="d-flex border border-danger border-2 mt-2 flex-md-wrap"
+        style="width: 8rem"
+      >
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+        <div class="p-2 border bg-primary-subtle">Flex item</div>
+      </div>
+    </div>
+
+    <!-- js -->
+    <script src="../bootstrap/bt_js/js_main.js"></script>
+  </body>
+</html>

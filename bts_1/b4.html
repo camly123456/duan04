@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <style>
+    .square {
+      width: 80px;
+      height: 80px;
+    }
+  </style>
+  <body>
+    <!-- đường viền Borders 
+    Border cả 4 cạnh
+    Border-0  bỏ hết viền
+    border-top
+    border-bottom
+    border-start
+    border-end
+   
+    border-top-0 là mất viền top 
+    các border khác cũng thế
+    
+    độ dày của border-1
+    từ 1 => 5
+
+    border-tên màu 
+
+    bg-opacity-75 là độ mờ bao nhiêu phần trăm
+
+    border-opacity-25 độ mờ của viền
+    -->
+
+    <div
+      class="square border m-3 d-flex justify-content-center align-items-center"
+    >
+      box1
+    </div>
+
+    <div class="my-3 border-bottom bg-opacity-75 bg-danger">học lập trình</div>
+
+    <div class="square border-top border-primary"></div>
+    <div class="square border-bottom border-primary"></div>
+    <div class="square border-start border-primary ms-1"></div>
+    <div class="square border-end border-primary"></div>
+
+    <div
+      class="mt-3 bg-warning border-bottom border-3 border-primary border-opacity-25"
+    >
+      độ dày của viền
+    </div>
+
+    <div
+      class="square d-flex justify-content-center align-items-center mt-1 border"
+    >
+      học
+    </div>
+
+    <!-- bo góc rounded cả 4 góc
+      rounded-top, bottom, end, start
+      rounded-circle bo hình tròn
+      rounded-pill hình viên thuốc 
+      -->
+
+    <div class="d-flex justify-content-between border-1" style="width: 700px">
+      <div class="rounded square text-bg-danger">học</div>
+      <div class="rounded-top square text-bg-danger">học</div>
+      <div class="rounded-bottom square text-bg-danger">học</div>
+      <div class="rounded-end square text-bg-danger">học</div>
+      <div class="rounded-start square text-bg-danger">học</div>
+      <div class="rounded-circle square text-bg-danger">học</div>
+      <div class="rounded-pill square text-bg-danger" style="height: 50px">
+        học
+      </div>
+    </div>
+
+    <!-- nhúng js bt -->
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
